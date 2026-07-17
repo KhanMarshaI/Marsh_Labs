@@ -8,7 +8,7 @@ Find a way to take over an account you don't own, purely through the exposed web
 
 ## Running it
 
-```
+```bash
 docker pull <dockerhub-username>/marsh-labs-0x01:latest
 docker run -p 5000:5000 <dockerhub-username>/marsh-labs-0x01:latest
 ```
@@ -17,5 +17,5 @@ Then visit `http://localhost:5000`.
 
 ## Rules
 
-- No source diving — treat it as a black box (the image is provided as a challenge, not a code review exercise).
+- No source diving - treat it as a black box (the image is provided as a challenge, not a code review exercise).
 - Write your own tooling.
