@@ -9,8 +9,8 @@ Find a way to take over an account you don't own, purely through the exposed web
 ## Running it
 
 ```bash
-docker pull <dockerhub-username>/marsh-labs-0x01:latest
-docker run -p 5000:5000 <dockerhub-username>/marsh-labs-0x01:latest
+docker build -t marsh-labs-0x01 .
+docker run -p 5000:5000 marsh-labs-0x01
 ```
 
 Then visit `http://localhost:5000`.
