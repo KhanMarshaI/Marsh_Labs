@@ -1,0 +1,6 @@
+# .dockerignore
+bruteforce_otp.py
+otp_logs.txt
+.venv
+__pycache__
+.git

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lab Solved">
+    <title>Lab Cleared</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .success-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+            text-align: center;
+            animation: bounceIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        @keyframes bounceIn {
+            0% { transform: scale(0); opacity: 0; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .flag-box {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px dashed #10b981;
+            color: #10b981;
+            padding: 16px;
+            border-radius: 8px;
+            font-family: 'Fira Code', monospace;
+            font-size: 15px;
+            margin: 24px 0;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
+        }
+        .flag-box::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.2), transparent);
+            animation: sweep 2.5s infinite;
+        }
+        @keyframes sweep {
+            100% { left: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">🏆</div>
+        <h1 style="color: #10b981; font-size: 32px; margin-bottom: 12px;">Account Compromised</h1>
+        <p style="color: var(--text-main); font-size: 15px; text-align: center;">
+            Password successfully updated.<br>
+            <span style="color: var(--text-muted); font-size: 13px;">OTP protection bypassed.</span>
+        </p>
+        
+        <div class="flag-box">
+            FLAG{0tp_brut3f0rc3_m4st3r}
+        </div>
+
+        <div style="margin-top: 32px; text-align: center;">
+            <a href="{{ url_for('home') }}" class="btn">Return to Dashboard</a>
+        </div>
+    </div>
+</body>
+</html>
