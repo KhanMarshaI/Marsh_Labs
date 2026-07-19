@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, session, redirect, url_for
-from Lab_0x01.utils import generate_otp, logger, secrets, update_password
+from utils import generate_otp, logger, secrets, update_password
 import sys, signal
 
 app = Flask(__name__)
